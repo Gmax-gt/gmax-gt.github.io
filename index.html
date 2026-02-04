@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yerba Mate YA!</title>
+    <link rel="stylesheet" type="text/css" href="estilos.css" media="all" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script> 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <!-- Header/Navbar -->
+    <header class="header" id="header">
+        <div class="logo">
+            <img src="imagenes\logo.png" alt="logo de la marca">
+        </div>
+        
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#productos">Productos</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">Nosotros</a>
+                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+                        <li><a class="dropdown-item" href="https://www.instagram.com/yerbayaok/" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+                            <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+                        </svg> yerbayaok</a></li>
+                        <li><a class="dropdown-item" href="tel:+3513915209"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
+                            <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+                        </svg> +351 759 4332</a></li>
+                        <li><a class="dropdown-item" href="mailto:matium1918@gmail.com"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope-at" viewBox="0 0 16 16">
+                            <path d="M2 2a2 2 0 0 0-2 2v8.01A2 2 0 0 0 2 14h5.5a.5.5 0 0 0 0-1H2a1 1 0 0 1-.966-.741l5.64-3.471L8 9.583l7-4.2V8.5a.5.5 0 0 0 1 0V4a2 2 0 0 0-2-2zm3.708 6.208L1 11.105V5.383zM1 4.217V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v.217l-7 4.2z"/>
+                            <path d="M14.247 14.269c1.01 0 1.587-.857 1.587-2.025v-.21C15.834 10.43 14.64 9 12.52 9h-.035C10.42 9 9 10.36 9 12.432v.214C9 14.82 10.438 16 12.358 16h.044c.594 0 1.018-.074 1.237-.175v-.73c-.245.11-.673.18-1.18.18h-.044c-1.334 0-2.571-.788-2.571-2.655v-.157c0-1.657 1.058-2.724 2.64-2.724h.04c1.535 0 2.484 1.05 2.484 2.326v.118c0 .975-.324 1.39-.639 1.39-.232 0-.41-.148-.41-.42v-2.19h-.906v.569h-.03c-.084-.298-.368-.63-.954-.63-.778 0-1.259.555-1.259 1.4v.528c0 .892.49 1.434 1.26 1.434.471 0 .896-.227 1.014-.643h.043c.118.42.617.648 1.12.648m-2.453-1.588v-.227c0-.546.227-.791.573-.791.297 0 .572.192.572.708v.367c0 .573-.253.744-.564.744-.354 0-.581-.215-.581-.8Z"/>
+                        </svg> genarocotignola1@gmail.com</a></li>
+                    </ul>
+                </li>
+                <li><a href="#footer">Donde Encontrarnos</a></li>
+            </ul>
+        </nav>
+        
+        <div class="login-container">
+            <!-- BOTÓN VER PRODUCTOS EN HEADER -->
+            <a href="#productos" class="ver-productos-header">Ver Productos</a>
+            
+            <!-- BOTÓN MI CUENTA -->
+            <button class="login-btn">
+                <i class="bi bi-person"></i>
+                <span>Mi Cuenta</span>
+            </button>
+        </div>
+        
+        <div class="container-icon">
+            <div class="container-cart-icon">
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    class="icon-cart"
+                >
+                    <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"
+                    />
+                </svg>
+                <div class="count-products">
+                    <span id="contador-productos">0</span>
+                </div>
+            </div>
+
+            <div class="container-cart-products hidden-cart"> 
+                <div class="row-product hidden">  
+                    <!-- Los productos del carrito se generarán dinámicamente aquí -->
+                </div>
+                <div class="cart-total hidden">
+                    <h3>Total:</h3>
+                    <span class="total-pagar">$0</span>
+                </div>
+                <p class="cart-empty">El carrito está vacío</p>
+                <button class="btn-empty-cart">Vaciar Carrito</button>
+                <button class="btn-go-to-pay">Ir a Pagar</button>
+            </div>
+        </div>  
+    </header>
+    
+    <!-- HERO SECTION CON TEXTO A LA IZQUIERDA -->
+    <section class="hero-section">
+        <div class="container">
+            <h1 class="hero-title">La mejor yerba mate, directo a tu mesa</h1>
+            <p class="hero-subtitle">
+                Disfruta del auténtico sabor argentino con nuestros productos premium. Envíos en toda Córdoba.
+            </p>
+          
+            <!-- BOTONES A LA IZQUIERDA -->
+            <div class="hero-buttons">
+                <a href="#productos" class="btn-productos">Ver productos</a>
+                <a href="#sobre-nosotros" class="btn-sobre-nosotros">Sobre nosotros</a>
+            </div>
+            
+            <p class="hero-slogan">Calidad y tradición en cada hoja seleccionada</p>
+        </div>
+    </section>
+
+    <!-- SECCIÓN SOBRE NOSOTROS -->
+    <section id="sobre-nosotros" class="sobre-nosotros-section">
+        <div class="sobre-nosotros-content">
+            <h2 class="sobre-nosotros-title">Sobre Nosotros</h2>
+            
+            <div class="sobre-nosotros-grid">
+                <div class="sobre-nosotros-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Nuestra Pasión</h3>
+                    <p>Seleccionamos las mejores hojas de yerba mate, manteniendo la tradición argentina con calidad premium.</p>
+                </div>
+                
+                <div class="sobre-nosotros-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>Compromiso con la Calidad</h3>
+                    <p>Cada producto pasa por controles para garantizar el sabor auténtico que aman nuestros clientes.</p>
+                </div>
+                
+                <div class="sobre-nosotros-card">
+                    <i class="fas fa-truck"></i>
+                    <h3>Envíos en Córdoba</h3>
+                    <p>Llevamos la yerba mate a tu puerta con envíos rápidos y seguros en toda la provincia de Córdoba.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contenido principal -->
+    <div class="main-content">
+        <div class="Productos-destacados" id="productos">
+            PRODUCTOS DESTACADOS
+        </div>
+        
+        <div class="container-items">   
+            <div class="item">
+                <figure>
+                    <img src="imagenes\yerba-mate-canarias-500g.v636946333893674250.webp" alt="producto" />  
+                </figure>
+                <div class="info-product">
+                    <h5>Yerba Canarias Clasica</h5>
+                    <p class="peso">500g</p>
+                    <p class="price">$6.000</p>
+                    <button class="btn-add-cart">Añadir al carrito</button>
+                </div>
+            </div>
+            
+            <div class="item">
+                <figure>
+                    <img src="imagenes\yerba-baldo.png" alt="producto" />  
+                </figure>
+                <div class="info-product">
+                    <h5>Yerba Baldo Tradicional</h5>
+                    <p class="peso">1 kg</p>
+                    <p class="price">$12.000</p>
+                    <button class="btn-add-cart">Añadir al carrito</button>
+                </div>
+            </div>
+            
+            <!-- Agrega más productos aquí según necesites -->
+            
+        </div>
+        
+        <!-- FORMAS DE PAGO CON LOGOS -->
+        <div class="container">
+            <h2>Formas de Pago</h2>
+            <div class="logos">
+                <div class="logo-pago">
+                    <img src="https://i0.wp.com/vaccaroweb.com.ar/wp-content/uploads/2015/12/forma-pago-efectivo-debito.png?w=1170" alt="Pago en efectivo o débito">
+                </div>
+                <div class="logo-pago">
+                    <img src="https://i0.wp.com/vaccaroweb.com.ar/wp-content/uploads/2015/12/forma-pago-deposito-bancario.png?w=1170" alt="Depósito bancario">
+                </div>
+                <div class="logo-pago">
+                    <img src="https://i0.wp.com/vaccaroweb.com.ar/wp-content/uploads/2015/12/forma-pago-visa.png?w=1170" alt="Pago con Visa">
+                </div>
+                <div class="logo-pago">
+                    <img src="https://i0.wp.com/vaccaroweb.com.ar/wp-content/uploads/2015/12/forma-pago-naranja.png?w=1170" alt="Pago con Naranja">
+                </div>
+                <div class="logo-pago">
+                    <img src="https://i0.wp.com/vaccaroweb.com.ar/wp-content/uploads/2015/12/forma-pago-mastercard.png?w=1170" alt="Pago con Mastercard">
+                </div>
+                <div class="logo-pago">
+                    <img src="https://i0.wp.com/vaccaroweb.com.ar/wp-content/uploads/2015/12/forma-pago-todo-pago.png?w=1170" alt="Pago con Todo Pago">
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer" id="footer">
+            <div class="footer-content">
+                <h3>Direccion</h3>
+                <h4 class="contact-info">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-house-door" viewBox="0 0 16 16">
+                        <path d="M8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4.5a.5.5 0 0 0 .5-.5v-4h2v4a.5.5 0 0 0 .5.5H14a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM2.5 14V7.707l5.5-5.5 5.5 5.5V14H10v-4a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5v4z"/>
+                    </svg>
+                    <p>Av. Emilio Caraffa 2855 Bº Villa Cabrera (5009) Córdoba</p>  
+                </h4>
+                <h4 class="contact-info">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
+                        <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+                    </svg>
+                    <p> (0351) 487.7575 / (0351) 487.2367</p>
+                </h4>
+                <h4 class="contact-info">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-stopwatch" viewBox="0 0 16 16">
+                        <path d="M8.5 5.6a.5.5 0 1 0-1 0v2.9h-3a.5.5 0 0 0 0 1H8a.5.5 0 0 0 .5-.5z"/>
+                        <path d="M6.5 1A.5.5 0 0 1 7 .5h2a.5.5 0 0 1 0 1v.57c1.36.196 2.594.78 3.584 1.64l.012-.013.354-.354-.354-.353a.5.5 0 0 1 .707-.708l1.414 1.415a.5.5 0 1 1-.707.707l-.353-.354-.354.354-.013.012A7 7 0 1 1 7 2.071V1.5a.5.5 0 0 1-.5-.5M8 3a6 6 0 1 0 .001 12A6 6 0 0 0 8 3"/>
+                    </svg>
+                    <p>Lunes a viernes de 9:00 a 13:00 y de 14:30 a 18:30 hs. <br> Sábados de 09:00 a 13:00 hs.</p>
+                </h4>
+                <h4 class="contact-info">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-briefcase" viewBox="0 0 16 16">
+                        <path d="M6.5 1A1.5 1.5 0 0 0 5 2.5V3H1.5A1.5 1.5 0 0 0 0 4.5v8A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5v-8A1.5 1.5 0 0 0 14.5 3H11v-.5A1.5 1.5 0 0 0 9.5 1zm0 1h3a.5.5 0 0 1 .5.5V3H6v-.5a.5.5 0 0 1 .5-.5m1.886 6.914L15 7.151V12.5a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5V7.15l6.614 1.764a1.5 1.5 0 0 0 .772 0M1.5 4h13a.5.5 0 0 1 .5.5v1.616L8.129 7.948a.5.5 0 0 1-.258 0L1 6.116V4.5a.5.5 0 0 1 .5-.5"/>
+                    </svg>
+                    <p>Matium1918@gmail.com</p>
+                </h4>
+            </div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d928.5682542803911!2d-64.21770728686535!3d-31.38646854576467!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x943298ef00000001%3A0x2537e69d956092ee!2sVaccaro!5e0!3m2!1ses-419!2sar!4v1719190625281!5m2!1ses-419!2sar" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </footer>
+    </div>
+    
+    <!-- Modal del Formulario - ESTILO PREMIUM -->
+    <!-- Reemplaza todo el modal del formulario con esto: -->
+    <!-- Modal del Formulario - CON CRUZ BLANCA -->
+    <div class="modal fade" id="orderFormModal" tabindex="-1" aria-hidden="true" data-bs-backdrop="static" data-bs-keyboard="false">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <!-- Encabezado con cruz blanca -->
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle">Iniciar Sesión</h5>
+                    <!-- Cruz blanca -->
+                    <button type="button" class="btn-close-custom" data-bs-dismiss="modal" aria-label="Close">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+                
+                <!-- Cuerpo del formulario -->
+                <div class="modal-body">
+                    <form id="orderForm" novalidate>
+                        <!-- Nombre -->
+                        <div class="mb-3">
+                            <label for="firstName" class="form-label">Nombre *</label>
+                            <input type="text" class="form-control" id="firstName" name="firstName" required placeholder="Ej: Juan">
+                            <div class="error-message" id="firstNameError">El nombre es requerido</div>
+                        </div>
+                        
+                        <!-- Apellido -->
+                        <div class="mb-3">
+                            <label for="lastName" class="form-label">Apellido *</label>
+                            <input type="text" class="form-control" id="lastName" name="lastName" required placeholder="Ej: Pérez">
+                            <div class="error-message" id="lastNameError">El apellido es requerido</div>
+                        </div>
+                        
+                        <!-- Teléfono -->
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Teléfono *</label>
+                            <input type="tel" class="form-control" id="phone" name="phone" required placeholder="Ej: 3511234567">
+                            <div class="error-message" id="phoneError">Ingresa un teléfono válido (10-15 dígitos)</div>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email *</label>
+                            <input type="email" class="form-control" id="email" name="email" required placeholder="ejemplo@gmail.com">
+                            <div class="error-message" id="emailError">Ingresa un email válido</div>
+                        </div>
+                        
+                        <!-- Dirección (opcional) -->
+                        <div class="mb-3">
+                            <label for="address" class="form-label">Dirección (opcional)</label>
+                            <input type="text" class="form-control" id="address" name="address" placeholder="Ej: Calle Falsa 123, Córdoba">
+                        </div>
+                        
+                        <!-- Información -->
+                        <div class="alert alert-info mb-4" style="font-size: 0.9rem; background-color: #f0f8ff; border-color: #b8daff;">
+                            <i class="bi bi-info-circle"></i> Completa tus datos para continuar con tu compra.
+                        </div>
+                        
+                        <!-- Botón submit -->
+                        <button type="submit" class="btn btn-success w-100 py-3">
+                            <i class="bi bi-person-check"></i> Iniciar Sesión
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // JavaScript para el efecto de scroll dinámico en el header
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Scroll suave para los enlaces internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    const headerHeight = document.querySelector('.header').offsetHeight;
+                    window.scrollTo({
+                        top: targetElement.offsetTop - headerHeight,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Animación para las tarjetas "Sobre Nosotros"
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.sobre-nosotros-card');
+            
+            cards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px)';
+                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            });
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            cards.forEach(card => observer.observe(card));
+        });
+    </script>
+    <script src="main.js" defer></script>
+</body>
+</html>
